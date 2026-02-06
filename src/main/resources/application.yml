@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: springboot-data-warehouse-etl
+
+  datasource:
+    jdbc-url: jdbc:postgresql://localhost:5432/dwh_db
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  batch:
+    jdbc:
+      initialize-schema: always
+    job:
+      enabled: true
+
+app:
+  datasource:
+    mysql:
+      jdbc-url: jdbc:mysql://localhost:3306/oltp_db
+      username: root
+      password: 4254@@@tu
+      driver-class-name: com.mysql.cj.jdbc.Driver

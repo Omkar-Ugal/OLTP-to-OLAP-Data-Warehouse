@@ -1,0 +1,33 @@
+// package com.omkar_warehouse_etl.springboot_data_warehouse_etl.config;
+
+// import javax.sql.DataSource;
+
+// import org.springframework.beans.factory.annotation.Qualifier;
+// import org.springframework.context.annotation.Bean;
+// import org.springframework.context.annotation.Configuration;
+// import org.springframework.context.annotation.Primary;
+// import org.springframework.boot.jdbc.DataSourceBuilder;
+// import org.springframework.jdbc.datasource.DataSourceTransactionManager;
+// import org.springframework.transaction.PlatformTransactionManager;
+
+// @Configuration
+// public class PostgresDataSourceConfig {
+
+//     @Bean
+//     @Primary
+//     public DataSource postgresDataSource() {
+//         return DataSourceBuilder.create()
+//                 .url("jdbc:postgresql://localhost:5432/dwh")
+//                 .username("postgres")
+//                 .password("postgres")
+//                 .driverClassName("org.postgresql.Driver")
+//                 .build();
+//     }
+
+//     @Bean(name = "postgresTransactionManager")
+//     public PlatformTransactionManager postgresTransactionManager(
+//             @Qualifier("postgresDataSource") DataSource dataSource
+//     ) {
+//         return new DataSourceTransactionManager(dataSource);
+//     }
+// }
